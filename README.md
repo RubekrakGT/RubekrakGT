@@ -45,9 +45,9 @@ Most of what I make lives somewhere between **the web** and **sound** 🎶
 <div align="center">
 
 ### 🎵 [PlaySphere](https://github.com/RubekrakGT/PlaySphere)
-*An online mp3 player built with JavaScript*
+*An online mp3 player with albums, queue and Jam Sessions*
 
-[![Repo](https://img.shields.io/badge/View%20repo-1a1a2e?style=for-the-badge&logo=github&logoColor=ff4fd8)](https://github.com/RubekrakGT/PlaySphere)
+[![Open PlaySphere](https://img.shields.io/badge/%E2%96%B6%20OPEN%20PLAYSPHERE-ff4fd8?style=for-the-badge&labelColor=1a1a2e)](https://playsphere.pages.dev/)
 
 </div>
 
