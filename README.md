@@ -67,7 +67,7 @@ Most of what I make lives somewhere between **the web** and **sound** 🎶
 
 <div align="center">
 
-(Add your links here, e.g. Discord, Instagram, email...)
+Discord: "https://discord.com/users/757215136481280101"
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:ff4fd8&height=120&section=footer" width="100%" />
 
