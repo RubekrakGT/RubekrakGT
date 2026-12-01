@@ -44,20 +44,10 @@ Most of what I make lives somewhere between **the web** and **sound** 🎶
 
 <div align="center">
 
-<a href="https://github.com/RubekrakGT/PlaySphere">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RubekrakGT&repo=PlaySphere&theme=radical&hide_border=true&bg_color=0d1117" alt="PlaySphere" />
-</a>
+### 🎵 [PlaySphere](https://github.com/RubekrakGT/PlaySphere)
+*An online mp3 player built with JavaScript*
 
-</div>
-
----
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=RubekrakGT&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RubekrakGT&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" />
+[![Repo](https://img.shields.io/badge/View%20repo-1a1a2e?style=for-the-badge&logo=github&logoColor=ff4fd8)](https://github.com/RubekrakGT/PlaySphere)
 
 </div>
 
@@ -67,7 +57,9 @@ Most of what I make lives somewhere between **the web** and **sound** 🎶
 
 <div align="center">
 
-Discord: "https://discord.com/users/757215136481280101"
+[![Discord](https://img.shields.io/badge/Discord-1a1a2e?style=for-the-badge&logo=discord&logoColor=ff4fd8)](https://discord.com/users/757215136481280101)
+
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:ff4fd8&height=120&section=footer" width="100%" />
 
